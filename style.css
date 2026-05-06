@@ -4,6 +4,11 @@ body{
 
   background-repeat: no-repeat;
   background-size: 100% 500px;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
 }
 
 .Card{
@@ -110,17 +115,4 @@ p{
   background-color: #382ae1;
   border: none;
   width: 100%;
-}
-
-body{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    height: 100vh;
-}
- .main-img{
-    width: 100%;
-
-    border-radius: 8px;
 }
